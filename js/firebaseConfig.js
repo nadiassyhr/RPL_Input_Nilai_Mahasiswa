@@ -4,13 +4,13 @@ import { getAnalytics } from "https://www.gstatic.com/firebasejs/9.22.2/firebase
 import { getFirestore } from "https://www.gstatic.com/firebasejs/9.22.2/firebase-firestore.js";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDyyFgho0Cd8CLX6RN7mpLTGhbjikfhZ7w",
-  authDomain: "input-nilai-mahasiswa-7.firebaseapp.com",
-  projectId: "input-nilai-mahasiswa-7",
-  storageBucket: "input-nilai-mahasiswa-7.firebasestorage.app",
-  messagingSenderId: "499799144209",
-  appId: "1:499799144209:web:ac18fe581437f037a1beb0",
-  measurementId: "G-95Y691FXRG"
+  apiKey: "AIzaSyCZ2ROMZ_UoNliLlQwHhCD6yQ4iUh9On0I",
+  authDomain: "input-nilai-mahasiswa-a6e39.firebaseapp.com",
+  projectId: "input-nilai-mahasiswa-a6e39",
+  storageBucket: "input-nilai-mahasiswa-a6e39.firebasestorage.app",
+  messagingSenderId: "178399706597",
+  appId: "1:178399706597:web:4de15182767e56753e030c",
+  measurementId: "G-VDEHMQCB9N"
 };
 
 const app = initializeApp(firebaseConfig);
